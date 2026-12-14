@@ -59,6 +59,7 @@ async function initDB() {
         console.log("3 Usuários de Homologação (Admin, Fisio e Cliente) criados/verificados com sucesso no Postgres!");
     } catch (e) {
         console.error("Erro na Database do Postgres:", e);
+        throw e;
     }
 }
 
